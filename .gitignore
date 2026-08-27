@@ -1,0 +1,7 @@
+config/
+logs/
+src/logs/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
